@@ -185,7 +185,7 @@
       const mm = String(nextWorkday.getMonth() + 1).padStart(2,"0");
       const dd = String(nextWorkday.getDate()).padStart(2,"0");
       const weekday = nextWorkday.toLocaleDateString("sv-SE", { weekday: "long" });
-      document.getElementById("next-workday-text").textContent = `Nästa dygn börjar ${weekday} ${yyyy}-${mm}-${dd} 05:30`;
+      document.getElementById("next-workday-text").textContent = `Nästa arbetsdygn börjar ${weekday} ${yyyy}-${mm}-${dd} 05:30`;
 
       // ALLTID visa aktuell klocka
       const nowHours = String(now.getHours()).padStart(2,'0');
@@ -218,3 +218,4 @@
   </script>
 </body>
 </html>
+
